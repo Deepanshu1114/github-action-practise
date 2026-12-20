@@ -3,7 +3,7 @@
 name: Hello
 # On tells when the workflow should run(Give indentation by tab)
 on:
-  pull_request: 
+  workflow_dispatch:  
 # Jobs
 #Should be inside workflows an dcna have more than one job
 jobs: 
