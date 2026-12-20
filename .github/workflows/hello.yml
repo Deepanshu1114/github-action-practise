@@ -1,0 +1,21 @@
+# Workflow[No indentation  is required for naming the workflow]
+#Should have name
+name: Hello
+# On tells when the workflow should run(Give indentation by tab)
+on:
+  pull_request: 
+# Jobs
+#Should be inside workflows an dcna have more than one job
+jobs: 
+  say-hello:
+    # create a short ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello to everyone
+        run: "Hello dosto"
+
+# Steps
+#Should be inside Jobs
+
+# Actions
+#Should be inside steps
